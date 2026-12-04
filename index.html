@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manu & Esteban · Sekun</title>
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;500;600&display=swap">
+<style>
+/* VOICE occasion, hushed: a private screening programme for one couple and their planner
+   IDEA the day laid out as a strip of film, frame by frame; a vintage fairy tale on 16mm
+   PICTURE a warm film still full width; then a film strip of their day from Apopka to Sanford
+   COLOUR ivory ground, linen cards, espresso ink, muted gold accent, film-black strip; night is the same in reverse
+   TYPE Cormorant Garamond for names and titles + Manrope for text
+   LAYOUT photo band; letter; films; strip; investment cards; Man's style; walls film; next steps */
+:root{color-scheme:light dark;--bg:light-dark(#F9F6F0,#15140f);--ink:light-dark(#2B241C,#f3ecd9);--mute:light-dark(#6B6256,#b3ad9c);--line:light-dark(#E4DACA,#34312a);--acc:light-dark(#9E7B42,#d6a764);--card:light-dark(#F2ECE1,#1d1b15);--film:#181712;--alt:light-dark(#F2ECE1,#211e17);--filmink:#f3ecd9}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--acc)}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,44px);margin-bottom:14px}
+h3{font-size:26px}
+p{margin:0 0 14px}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(36px,5vw,72px) max(5vw,18px)}
+.lede{max-width:62ch}
+.tab:focus-visible,.frame:focus-visible,.nav button:focus-visible,.btn:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;min-height:min(80svh,740px);display:grid;align-items:end;color:#fff8e7;overflow:hidden;background:#1d1b15}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,18,12,.15) 0%,rgba(20,18,12,0) 35%,rgba(20,18,12,.78))}
+.hero .cap{position:relative;z-index:1;padding:clamp(24px,5vw,64px) max(5vw,18px)}
+.hero .brand{font-size:14px;letter-spacing:.02em;opacity:.85;margin-bottom:10px}
+.hero h1{font-size:clamp(52px,9vw,104px)}
+.hero .when{font-size:17px;margin-top:12px;opacity:.92}
+.hero .tag{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(22px,2.6vw,30px);margin-top:6px;opacity:.95}
+.hero .photo{position:absolute;right:max(5vw,18px);top:20px;z-index:1;font-size:13px;opacity:.75}
+</style>
+<header class="hero">
+<img src="bride.jpg" alt="A bride at the Brooklyn waterfront, her veil running out behind her, the Manhattan Bridge across the water">
+<div class="photo">Veejay &amp; Ryan, Brooklyn · filmed by Cao Vi</div>
+<div class="cap">
+<div class="brand">Sekun's Collection · for Manu &amp; Esteban</div>
+<h1>Manu &amp; Esteban</h1>
+<div class="when">Saturday, 10 April 2027 · Apopka &amp; Sanford, Florida</div>
+<div class="tag">A vintage love story, filmed like cinema.</div>
+</div>
+</header>
+
+<style>
+.unfold{padding:clamp(72px,14vw,180px) max(5vw,18px) clamp(40px,7vw,96px)}
+.u{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(48px,9.5vw,120px);line-height:1;letter-spacing:-.02em;margin:0;max-width:11ch;text-wrap:balance}
+.u span{display:inline-block;transition:opacity 1.2s ease,transform 1.2s ease,filter 1.2s ease}
+.js .u span{opacity:0;transform:translateY(22px);filter:blur(8px)}
+.js .u.in span{opacity:1;transform:none;filter:none}
+.u.in span:nth-child(2){transition-delay:.35s}.u.in span:nth-child(3){transition-delay:.7s}.u.in span:nth-child(4){transition-delay:1.05s}.u.in span:nth-child(5){transition-delay:1.5s;color:var(--acc)}
+.rule{height:1px;background:var(--acc);width:0;margin-top:clamp(24px,4vw,44px);transition:width 1.6s ease 2.2s}
+.js .u.in+.rule{width:min(320px,60%)}
+html:not(.js) .rule{width:min(320px,60%)}
+@media (prefers-reduced-motion:reduce){.js .u span{opacity:1;transform:none;filter:none}.rule{width:min(320px,60%)}}
+.letter{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,72px)}
+.letter p{font-size:17px}
+.sign{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:26px}
+.seconds{border-left:1px solid var(--line);padding-left:clamp(18px,3vw,36px)}
+.seconds li{margin-bottom:12px}
+.seconds ul{padding-left:18px;margin:0}
+@media(max-width:900px){.letter{grid-template-columns:minmax(0,1fr)}.seconds{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:22px}}
+</style>
+<section class="unfold"><div class="wrap">
+<p class="u" id="unf" aria-label="Your story is still unfolding."><span>Your</span> <span>story</span> <span>is</span> <span>still</span> <span>unfolding.</span></p>
+<div class="rule"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap letter">
+<div><p class="sign">From Cao Vi &amp; Kit</p></div>
+<div>
+<p>Hi Manu &amp; Esteban,</p>
+<p>It meant the world catching up with you both, and hearing how your day came together, from Apopka to Andrew's house in Sanford. A vintage, fairy-tale evening built around real moments and the people who know you best is everything we love filming.</p>
+<p>We put this private page together for the two of you (and your wedding planner) so everything is in one clean place: the films we showed you, how your day unfolds frame by frame, a simple two-part payment plan, and our photography pairing with Man Huynh.</p>
+<div class="seconds">
+<p>A wedding happens once, and the moments that matter most are often the ones nobody planned, the ones the two of you won't even see:</p>
+<ul>
+<li>Your church vows in Apopka, and the quiet faces of the people watching you say them.</li>
+<li>Friends and family speaking to camera in their own words: how they actually see the two of you.</li>
+<li>The candlelight, laughter, and unscripted energy taking over Andrew's house in Sanford.</li>
+<li>A film that doesn't feel like a staged wedding trend, but like a classic movie you'll pull up every anniversary.</li>
+</ul>
+</div>
+<p style="margin-top:14px">Take your time, watch with the sound on, and share this page with your planner whenever you're ready.</p>
+</div>
+</div></section>
+
+<style>
+.films{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:22px}
+.film{text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:10px}
+.film .im{aspect-ratio:4/3;border-radius:4px;overflow:hidden;background:var(--film)}
+.film .im img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.film:hover .im img{transform:scale(1.03)}
+.film h3{font-size:26px}
+.film .w{font-size:14px;color:var(--mute)}
+.film .go{font-size:14px;font-weight:600;color:var(--acc)}
+@media(max-width:700px){.films{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="background:var(--alt)"><div class="wrap">
+<h2>Watch our films</h2>
+<p class="lede">Watch with the sound on. Listen for the candid guest voices, and notice how Super 8 and film texture turn real moments into something timeless.</p>
+<div class="films">
+<a class="film" href="https://cueday.io/sekunscollection/veejay-and-ryan" target="_blank" rel="noopener">
+<div class="im"><img src="bride.jpg" alt="A bride at the Brooklyn waterfront with the Manhattan Bridge behind her"></div>
+<h3>A dreamy wedding in Brooklyn</h3><div class="w">Veejay &amp; Ryan · Digital, Super 8 &amp; candid guest voices</div><span class="go">Watch the film →</span></a>
+<a class="film" href="https://cueday.io/sekunscollection/huynh-diana" target="_blank" rel="noopener">
+<div class="im"><img src="huynh-diana.jpg" alt="A bride in profile at a window, her bridesmaids behind her in the light"></div>
+<h3>A timeless celebration in Vietnam</h3><div class="w">Symmetrical framing, organic documentary energy</div><span class="go">Watch the film →</span></a>
+</div>
+</div></section>
+
+<style>
+.filmband{background:var(--film);color:var(--filmink)}
+.filmband h2{color:var(--filmink)}
+.filmband .lede{color:#c9c1ab}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:22px 0;margin-top:22px;background:#0e0d0a;border-radius:4px;scrollbar-width:thin}
+.frame{flex:0 0 clamp(210px,24vw,250px);scroll-snap-align:start;position:relative;padding:30px 12px;border:0;background:transparent;color:inherit;text-align:left;cursor:pointer;font:inherit}
+.frame::before,.frame::after{content:"";position:absolute;left:0;right:0;height:12px;background:repeating-linear-gradient(90deg,transparent 0 10px,#2b2920 10px 22px,transparent 22px 30px)}
+.frame::before{top:6px}.frame::after{bottom:6px}
+.cell{height:170px;border-radius:3px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(160deg,#3a2f1d,#1f1a12);border:1px solid #3d382b;transition:transform .25s}
+.frame[aria-current=true] .cell{background:linear-gradient(160deg,#9E7B42,#4a3418);border-color:#d6a764;transform:translateY(-3px)}
+.cell .n{font-family:'Cormorant Garamond',serif;font-size:22px;color:#d6a764}
+.frame[aria-current=true] .cell .n{color:#f3ecd9}
+.cell .t{font-family:'Cormorant Garamond',serif;font-size:26px;line-height:1.05}
+.cell .s{font-size:13px;color:#e7dcc0}
+.nav{display:flex;gap:8px;justify-content:flex-end;margin-top:10px}
+.nav button{width:44px;height:44px;border-radius:50%;border:1px solid #4a463b;background:transparent;color:var(--filmink);font-size:18px;cursor:pointer}
+.detail{margin-top:22px;border-top:1px solid #36332a;padding-top:22px;max-width:760px}
+.detail .k{font-size:13px;color:#a59e89;margin-bottom:6px}
+.detail h3{color:var(--filmink);margin-bottom:10px}
+.detail p{color:#d9cfb6;font-size:17px}
+</style>
+<section class="band filmband" id="day"><div class="wrap">
+<h2>Your day, frame by frame</h2>
+<p class="lede">From your church ceremony in Apopka to a fairy-tale evening twenty minutes away in Sanford. Tap a frame to see what we film.</p>
+<div class="strip" id="strip" tabindex="0" aria-label="Your wedding day as a film strip"></div>
+<div class="nav"><button id="prev" aria-label="Previous frame">←</button><button id="next" aria-label="Next frame">→</button></div>
+<div class="detail" aria-live="polite"><div class="k" id="dk"></div><h3 id="dt"></h3><p id="dd"></p></div>
+</div></section>
+
+<style>
+.boxes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:22px 0 26px}
+.box{background:var(--bg);border:1px solid var(--acc);border-radius:6px;padding:22px}
+.box h3{font-size:24px;margin-bottom:10px}
+.box p{font-size:15px;margin:0}
+.gl{margin:10px 0 0;padding-left:18px;font-size:15px}.gl li{margin-bottom:8px}.gl b{font-weight:600}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}
+.opt{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:28px 24px;display:flex;flex-direction:column}
+.opt.sel{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.eye{font-size:13px;color:var(--acc);font-weight:600;margin-bottom:6px}
+.price{font-family:'Cormorant Garamond',serif;font-size:50px;line-height:1;margin:12px 0 6px;font-variant-numeric:lining-nums}
+.break{font-size:13px;color:var(--mute);margin-bottom:8px}
+.lab{font-size:13px;font-weight:600;color:var(--mute);margin:18px 0 6px}
+.opt ul{list-style:none;padding:0;margin:0}
+.opt li{padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.opt li:first-child{border-top:0}
+.pay{margin-top:auto;padding-top:20px}
+.paybox{border:1px solid var(--line);border-radius:4px;background:var(--bg);padding:6px 14px;font-size:15px}
+.paybox div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line)}
+.paybox div:first-child{border-top:0}
+.paybox b{font-weight:600;white-space:nowrap}
+.paynote{font-size:13px;color:var(--mute);margin:8px 0 0}
+.btn{display:flex;align-items:center;justify-content:center;margin-top:18px;min-height:48px;padding:0 20px;border-radius:999px;font:600 15px Manrope,sans-serif;text-decoration:none;border:1px solid var(--ink);color:var(--ink)}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.mail{font-size:13px;color:var(--mute);text-align:center;margin-top:8px}
+@media(max-width:900px){.boxes,.opts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="investment" style="background:var(--alt)"><div class="wrap">
+<h2>The Investment</h2>
+<p class="lede">All prices are flat US dollars: no VAT, and zero travel fees for Apopka &amp; Sanford. You can lock April 10 video first, with zero pressure to decide on photography today.</p>
+<div class="boxes">
+<div class="box"><h3>Cao Vi's friend gifts: $2,400 included at $0</h3><p>Because you're family to us, Cao Vi is gifting two of our signature brochure additions alongside your wedding film:</p><ul class="gl"><li><b>One roll of 16mm cinema film ($1,200 value).</b> Super 8 holds the warm nostalgia of a home movie; 16mm turns your church vows and Sanford portraits into real cinema.</li><li><b>The Prologue, your pre-wedding film ($1,200 value).</b> An unhurried love-story film shot before April 10, made to project onto the walls at Andrew's house so your guests feel your story before dinner begins.</li></ul></div>
+<div class="box"><h3>Holding April 10 through Friday, 11 December</h3><p>April 10 is already a double-booked date on our calendar, and Cao Vi is prioritizing your wedding personally. Reserving with your $2,250 retainer by Friday, 11 December locks your date, keeps Cao Vi shooting your day, and secures both $1,200 gifts.</p></div>
+</div>
+<div class="opts">
+<article class="opt sel">
+<div class="eye">Lock April 10 video first</div>
+<h3>The Diamond Collection</h3>
+<div class="price">$4,500</div>
+<div class="break">Flat USD · $0 local travel · No VAT · Includes $2,400 in gifted cinema &amp; pre-wedding film</div>
+<div class="lab">Coverage</div>
+<ul>
+<li>8–10 hours of full wedding day coverage (Apopka church + Sanford reception)</li>
+<li>Cao Vi and a second cinematographer, catching your vows and your guests' reactions at the same moment</li>
+<li>Digital + Super 8 + complimentary 16mm cinema film ($1,200 value)</li>
+<li>Aerial drone over Andrew's Sanford grounds + custom reception lighting</li>
+<li>Candid guest interviews woven naturally into your day</li>
+<li>The Prologue pre-wedding shoot included ($1,200 value): shoot locally in Central Florida, or over Manu's February 1 birthday weekend in LA with zero crew travel cost</li>
+</ul>
+<div class="lab">The films you keep</div>
+<ul>
+<li>Wedding film, 7–8 minutes</li>
+<li>Highlight film, 1–2 minutes (plus a short teaser)</li>
+<li>3 wedding shorts, 20–40 seconds each, made for sharing</li>
+<li>Uncut Super 8 &amp; 16mm film reels</li>
+<li>Best footage, color graded (our FOMO film)</li>
+<li>A private, Netflix-style streaming &amp; download gallery</li>
+<li>The Prologue: a pre-wedding love-story film, ready to project onto the walls at Andrew's house ($1,200 value · gifted)</li>
+</ul>
+<div class="pay">
+<div class="lab" style="margin-top:0">Payment plan</div>
+<div class="paybox">
+<div><span>Retainer · locks 10 April 2027</span><b>$2,250</b></div>
+<div><span>Balance · due 11 March 2027</span><b>$2,250</b></div>
+</div>
+<a class="btn solid" href="mailto:kit.sekunscollection@gmail.com?subject=April%2010%20Video%20%E2%80%94%20Manu%20%26%20Esteban">Reserve April 10 Video →</a>
+</div>
+</article>
+<article class="opt">
+<div class="eye">Optional · decide anytime after video</div>
+<h3>Sekun Photography Pairing</h3>
+<div class="price">$3,850</div>
+<div class="break">Or $3,500 when paired with video ($350 Collective Courtesy → $8,000 combined)</div>
+<div class="lab">Coverage</div>
+<ul>
+<li>Two photographers curated from Sekun's Collection (Man Huynh of Hori Creative + a second photographer)</li>
+<li>Cao Vi as creative director across both photo &amp; video, so your entire wedding shares one cohesive, vintage fairy-tale aesthetic</li>
+<li>A 15-minute intro call with Man Huynh before you commit</li>
+<li>Optional 35mm film photography, at film roll &amp; lab scan cost only</li>
+</ul>
+<div class="lab">What you keep</div>
+<ul>
+<li>500+ curated, full-resolution edited photographs</li>
+<li>Sneak peek gallery within 1–7 days</li>
+<li>Complete gallery delivered within 2–6 weeks</li>
+</ul>
+<div class="pay">
+<div class="lab" style="margin-top:0">Payment plan, paired with video ($8,000)</div>
+<div class="paybox">
+<div><span>Retainer · locks photo + video</span><b>$4,000</b></div>
+<div><span>Balance · due 11 March 2027</span><b>$4,000</b></div>
+</div>
+<p class="paynote">Adding photography after you've reserved video: $1,750 when you add it, $1,750 with your balance on 11 March.</p>
+<a class="btn" href="mailto:kit.sekunscollection@gmail.com?subject=Intro%20Call%20with%20Man%20Huynh%20%E2%80%94%20Manu%20%26%20Esteban">Request a 15-min call with Man →</a>
+</div>
+</article>
+</div>
+<p class="mail">Buttons open an email to kit.sekunscollection@gmail.com</p>
+</div></section>
+
+<style>
+.style{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-top:20px;scrollbar-width:thin}
+.style img{flex:none;height:clamp(200px,34vw,340px);width:auto;scroll-snap-align:start;border-radius:3px;object-fit:cover}
+</style>
+<section class="band" style="padding-top:0;background:var(--alt)"><div class="wrap">
+<h3>Man Huynh's Photography Style (Hori Creative)</h3>
+<div class="style" aria-label="Man Huynh's photography style">
+<img src="man-1.jpg" alt="A couple kissing in the surf at golden hour, he carries her as the waves come in">
+<img src="man-2.jpg" alt="A groom in a tuxedo with a glass of white wine, looking toward the window light">
+<img src="man-3.jpg" alt="A bride and groom embracing on a clifftop above the sea under a soft marine fog">
+<img src="man-4.jpg" alt="Black and white: a guest in a satin dress with a coupe glass, smiling on the dance floor">
+<img src="man-5.jpg" alt="On film: guests in silhouette under stage lights at the reception">
+</div>
+</div></section>
+
+<style>
+.walls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(18px,4vw,56px);align-items:start}
+.walls p{font-size:17px}
+@media(max-width:900px){.walls{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="wrap walls">
+<div><h2>Included in your gift: The Prologue</h2><p class="eye" style="font-size:14px">$1,200 brochure value · Our gift to you both</p></div>
+<div><p>It is the one part of the work that is completely unhurried: no schedule, no guests, nobody waiting. By your wedding morning you already feel effortless in front of the camera, which shows in every frame we shoot on April 10.</p>
+<p>Even better: we'll deliver it ahead of the wedding so you can project your love story right onto the blank walls at Andrew's house in Sanford. Since Cao Vi is based in Los Angeles now, we can even film it over your February 1 birthday weekend in California with zero crew travel fee.</p></div>
+</div></section>
+
+<style>
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:14px;max-width:720px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:baseline;font-size:17px;color:var(--filmink)}
+.steps li::before{content:counter(s);font-family:'Cormorant Garamond',serif;font-size:30px;color:#d6a764}
+.cta{display:flex;flex-direction:column;align-items:center;margin-top:34px}
+.cta .btn{background:var(--filmink);color:var(--film);border-color:var(--filmink);min-width:min(100%,320px)}
+.cta .mail{color:#a59e89}
+.contact{margin-top:30px;font-size:16px;color:#d9cfb6}
+.contact a{color:#d6a764}
+footer{background:var(--film);color:#a59e89;padding:28px max(5vw,18px);font-size:13px;border-top:1px solid #36332a}
+</style>
+<section class="band filmband"><div class="wrap">
+<h2>What happens next</h2>
+<ol class="steps">
+<li>Watch the films together and share this page with your wedding planner.</li>
+<li>Reply to Kit's email (or message Cao Vi in the group chat) to lock April 10 video, and let us know if you'd like to meet Man Huynh for photography.</li>
+<li>We send the agreement and retainer link the same day. Pay fee-free by Zelle or bank transfer (card payments carry a 4% processing fee).</li>
+<li>April 10 is officially locked on our calendar, your price is fixed, and we dive straight into your Pinterest mood board and Sanford projector film ideas.</li>
+</ol>
+<div class="cta"><a class="btn" href="mailto:kit.sekunscollection@gmail.com?subject=April%2010%20Wedding%20Film%20%E2%80%94%20Manu%20%26%20Esteban">Reserve 10 April 2027 →</a><p class="mail">kit.sekunscollection@gmail.com</p></div>
+<p class="contact">Kit Hoang, Client Experience · (689) 268-5219 · <a href="mailto:kit.sekunscollection@gmail.com">kit.sekunscollection@gmail.com</a><br><a href="https://www.sekunscollection.com" target="_blank" rel="noopener">sekunscollection.com</a> · Instagram @sekun.collection</p>
+</div></section>
+
+<footer>Sekun's Collection · Cao Vi, cinematographer · Weddings on Super 8, 16mm and digital · United States · Asia · Worldwide</footer>
+
+<script>
+{
+const S=[
+{n:'Getting ready',w:'Before the day accelerates',d:'The quiet anticipation, finishing touches, and candid behind-the-scenes moments before the day accelerates.'},
+{n:'The church ceremony',w:'Apopka',d:"Two cinematographers on your vows and your families' reactions at the exact same second, with your vows captured on true 16mm cinema film."},
+{n:'Portraits & golden hour',w:'Sanford',d:"Unhurried, vintage-inspired movement around Andrew's house and grounds, framed like classic cinema rather than stiff poses."},
+{n:'Cocktail hour & guest voices',w:'Sanford',d:"Candid interviews with your favorite people telling your story in their own words, catching the love you're too busy hosting to hear."},
+{n:'Dinner, toasts & dancing',w:'Until the end of the night',d:'Lighting, drone over the grounds, and two cameras catching every toast, laugh, and late-night dance floor moment until the end of the night.'}];
+let f=0;
+const strip=document.getElementById('strip');
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function render(){
+strip.innerHTML=S.map((st,i)=>`<button class="frame" data-i="${i}" aria-current="${i===f}"><div class="cell"><span class="n">${i+1}</span><div><div class="t">${esc(st.n)}</div><div class="s">${esc(st.w)}</div></div></div></button>`).join('');
+document.getElementById('dk').textContent='Frame '+(f+1)+' · '+S[f].w;
+document.getElementById('dt').textContent=S[f].n;
+document.getElementById('dd').textContent=S[f].d;
+}
+const go=i=>{f=Math.max(0,Math.min(S.length-1,i));render();strip.children[f].scrollIntoView({behavior:'smooth',block:'nearest',inline:'nearest'})};
+strip.addEventListener('click',e=>{const b=e.target.closest('.frame');if(b)go(+b.dataset.i)});
+document.getElementById('prev').addEventListener('click',()=>go(f-1));
+document.getElementById('next').addEventListener('click',()=>go(f+1));
+strip.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(f+1);if(e.key==='ArrowLeft')go(f-1)});
+render();
+const u=document.getElementById('unf');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){u.classList.add('in');io.disconnect()}})},{threshold:.6});io.observe(u)}else{u.classList.add('in')}
+}
+</script>
+</body>
+</html>
